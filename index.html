@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather forecast</h1>
+        <div class="weather-card">
+            <h2 class="city-name">Kursk</h2>
+            <div class="weather-info">
+                <div class="temp"><span class="temp-value">--</span>°C</div>
+                <p class="desc description">Loading...</p> 
+                <!-- Добавили класс desc для стиля и description для JS -->
+                <div class="details">
+                    <p>Humidity: <span class="humidity-value">--</span>%</p>
+                    <p>Wind: <span class="wind-value">--</span> m/s</p>
+                </div>
+            </div>
+            <button class="update-btn">Update</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
